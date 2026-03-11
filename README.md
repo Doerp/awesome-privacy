@@ -1595,6 +1595,7 @@ Here are some open source and truly private (no personal data and/or credit card
 - [🤖](#icons) [Privacy Browser](https://www.stoutner.com/privacy-browser/)
 - [Tor Browser](https://www.torproject.org/) - iOS/Android. Defend yourself against tracking and surveillance and circumvent censorship.
 - [Cromite](https://www.cromite.org/) - Cromite is a Chromium fork based on Bromite with built-in support for ad blocking and an eye for privacy.
+- [Captchainbox](https://captchainbox.com) - The CAPTCHA for your inbox. Bot protection for your inbox. Known contacts get through instantly, unknown senders prove they're human with a simple CAPTCHA. *(Email, Productivity, Security, Anti-Spam, SaaS, Gmail, Email Security, $5/month with 7-day free trial)*
 
 #### Desktop
 - [Ungoogled Chromium](https://github.com/ungoogled-software/ungoogled-chromium) - A lightweight approach to removing Google web service dependency. Ungoogled-chromium is Google Chromium, sans dependency on Google web services.
